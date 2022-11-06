@@ -31,7 +31,10 @@
 [Cсылка](https://qoer.github.io/react-weather-info-master/)
 
 ## Дополнительные материалы по проекту:
-[Техническое задание на разработку программного программного продукта](https://github.com/Qoer/wheser/wiki/Wether-team/_edit)
-[Календарный график работ по разработке программного продукта](https://github.com/Qoer/wheser/wiki/Wether-team/_edit)
-[Техническая документация программного продукта](https://github.com/Qoer/wheser/wiki/Wether-team/_edit)
-[Акт сдачи-приемки программного продукта](https://github.com/Qoer/wheser/wiki/Wether-team/_edit)
+[Техническое задание на разработку программного программного продукта](https://github.com/Qoer/wheser/wiki/Weather-team)
+
+[Календарный график работ по разработке программного продукта](https://github.com/Qoer/wheser/wiki/Weather-team)
+
+[Техническая документация программного продукта](https://github.com/Qoer/wheser/wiki/Weather-team)
+
+[Акт сдачи-приемки программного продукта](https://github.com/Qoer/wheser/wiki/Weather-team)
